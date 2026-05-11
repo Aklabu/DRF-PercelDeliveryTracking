@@ -1,0 +1,638 @@
+{
+  "info": {
+    "_postman_id": "893aaf98-9146-44a7-8045-6188c4844d04",
+    "name": "Delivery Tracking",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "46563624",
+    "_collection_link": "https://go.postman.co/collection/46563624-893aaf98-9146-44a7-8045-6188c4844d04?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "register",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "email",
+              "value": "driver3@gmail.com",
+              "type": "text",
+              "uuid": "a34e346b-460c-4499-a1e8-e148711940e8"
+            },
+            {
+              "key": "password",
+              "value": "#jvai2025",
+              "type": "text",
+              "uuid": "e5a68892-72bb-4f12-8c62-47bed3b94a81"
+            },
+            {
+              "key": "full_name",
+              "value": "sohan12@gmail.com",
+              "type": "text",
+              "uuid": "3d8b0597-c8ec-4704-a7c7-f0dbdab5a853"
+            },
+            {
+              "key": "birth_date",
+              "value": "1998-01-01",
+              "type": "text",
+              "uuid": "744bb0a6-5679-40db-b8e1-051df63bda3a"
+            },
+            {
+              "key": "gender",
+              "value": "M",
+              "type": "text",
+              "uuid": "22688dac-634e-465a-a5ef-07fb3e97f134"
+            },
+            {
+              "key": "address",
+              "value": "Mohammadpur, Dhaka",
+              "type": "text",
+              "uuid": "41b54596-2e10-4d3e-ace0-d373e6752b01"
+            },
+            {
+              "key": "phone_no",
+              "value": "01788778877",
+              "type": "text",
+              "uuid": "b324c19c-aee9-4efa-8d1b-afae97e8c4eb"
+            },
+            {
+              "key": "national_id",
+              "value": "123456789",
+              "type": "text",
+              "uuid": "34e1f955-4fb5-4c28-8ab3-ecdaef2beb66"
+            },
+            {
+              "key": "license_number",
+              "value": "987654321",
+              "type": "text",
+              "uuid": "b6ce0c60-1ff8-4f11-8664-c7e9aea016a6"
+            },
+            {
+              "key": "vehicle_number",
+              "value": "789",
+              "type": "text",
+              "uuid": "10f84dda-fe34-4182-8b4b-740a2696730c"
+            },
+            {
+              "key": "additional_info",
+              "value": "Emergency Contact - 01766666666",
+              "type": "text",
+              "uuid": "e047aaaa-397a-4cc4-bb43-99996ada2f8e"
+            },
+            {
+              "key": "profile_pic",
+              "type": "file",
+              "uuid": "7fc607cb-f8fb-45a6-a0fb-9ec0c952b1ac",
+              "src": "/C:/Users/mdjon/Pictures/New folder/360_F_364211147_1qgLVxv1Tcq0Ohz3FawUfrtONzz8nq3e.jpg"
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/auth/register/",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "auth",
+            "register",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "login",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"email\": \"driver1@example.com\",\r\n  \"password\": \"@jvai2025\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/auth/login/",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "auth",
+            "login",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "logout",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzU1NTYwNjc1LCJpYXQiOjE3NTU1NTcwNzUsImp0aSI6ImQ4MmM1OTM4MmVkZTRjODlhMDNlNzkwYjc5YzAwNWQ2IiwidXNlcl9pZCI6IjIifQ.Gw6Zl4oD-ekte146Qtzw7LDXqqAfjbtqnYyx8lpcvuM",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"refresh\": \"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc1NTY0MzQ3NSwiaWF0IjoxNzU1NTU3MDc1LCJqdGkiOiJiMzFhN2JiMWMxMGE0MWVhYjkzMzljOWUxNDYzOGY4NSIsInVzZXJfaWQiOiIyIn0.sxQtuulqCyMJEoPM98JqJ14dwkj8iiGvispkYrIgXpo\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/auth/logout/",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "auth",
+            "logout",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "password change",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzU1NTU5Mjc1LCJpYXQiOjE3NTU1NTU2NzUsImp0aSI6ImFjMmYxZThkOGRiMjQ1NDViMjdmNzM3YjE2MWZhMzQ0IiwidXNlcl9pZCI6IjIifQ.u4-O5F4MEgNZSvk5n2biJtjyFYWA4mBmXcZfBCkKCXQ",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"old_password\": \"@jvai2025\",\r\n  \"new_password\": \"#jvai2025\",\r\n  \"confirm_password\": \"#jvai2025\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/auth/password/change/",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "auth",
+            "password",
+            "change",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "password forgot",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"email\": \"driver1@gmail.com\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/auth/password/forgot/",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "auth",
+            "password",
+            "forgot",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "password reset",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"email\": \"driver1@gmail.com\",\r\n  \"otp\": \"731531\",\r\n  \"new_password\": \"%jvai2025\",\r\n  \"confirm_password\": \"%jvai2025\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/auth/password/reset/",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "auth",
+            "password",
+            "reset",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "profile",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzU1NTU5Mjc1LCJpYXQiOjE3NTU1NTU2NzUsImp0aSI6ImFjMmYxZThkOGRiMjQ1NDViMjdmNzM3YjE2MWZhMzQ0IiwidXNlcl9pZCI6IjIifQ.u4-O5F4MEgNZSvk5n2biJtjyFYWA4mBmXcZfBCkKCXQ",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"full_name\": \"Demo Driver\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/auth/profile/",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "auth",
+            "profile",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Current Order",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzU1NTYwNjc1LCJpYXQiOjE3NTU1NTcwNzUsImp0aSI6ImQ4MmM1OTM4MmVkZTRjODlhMDNlNzkwYjc5YzAwNWQ2IiwidXNlcl9pZCI6IjIifQ.Gw6Zl4oD-ekte146Qtzw7LDXqqAfjbtqnYyx8lpcvuM",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/driver/orders/current/",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "driver",
+            "orders",
+            "current",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Specific Current Order",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "Trip Start",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzU1NTYwNjc1LCJpYXQiOjE3NTU1NTcwNzUsImp0aSI6ImQ4MmM1OTM4MmVkZTRjODlhMDNlNzkwYjc5YzAwNWQ2IiwidXNlcl9pZCI6IjIifQ.Gw6Zl4oD-ekte146Qtzw7LDXqqAfjbtqnYyx8lpcvuM",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"order_id\": 1\r\n    \r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/driver/orders/start/",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "driver",
+            "orders",
+            "start",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Complete Order",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzU1NTYwNjc1LCJpYXQiOjE3NTU1NTcwNzUsImp0aSI6ImQ4MmM1OTM4MmVkZTRjODlhMDNlNzkwYjc5YzAwNWQ2IiwidXNlcl9pZCI6IjIifQ.Gw6Zl4oD-ekte146Qtzw7LDXqqAfjbtqnYyx8lpcvuM",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "order_id",
+              "value": "1",
+              "type": "text",
+              "uuid": "5fe1242a-cce6-4afa-a3e3-96432ebef631"
+            },
+            {
+              "key": "proof_image",
+              "type": "file",
+              "uuid": "34bb4460-c356-41f7-8832-9015fc682bb1",
+              "src": "/C:/Users/mdjon/Pictures/redmi bud 5/171998432724.Redmi Buds 5 Active.1.webp"
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/driver/orders/complete/",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "driver",
+            "orders",
+            "complete",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Order History",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzU1NTYwNjc1LCJpYXQiOjE3NTU1NTcwNzUsImp0aSI6ImQ4MmM1OTM4MmVkZTRjODlhMDNlNzkwYjc5YzAwNWQ2IiwidXNlcl9pZCI6IjIifQ.Gw6Zl4oD-ekte146Qtzw7LDXqqAfjbtqnYyx8lpcvuM",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/driver/orders/history/",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "driver",
+            "orders",
+            "history",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Specific Order History",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "Tracking",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "tracking_id",
+              "value": "02181889",
+              "type": "text",
+              "uuid": "70335a9c-fd6e-4852-91a2-c0d7c828d3f1",
+              "disabled": true
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/tracking/?tracking_id=61700690",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "tracking",
+            ""
+          ],
+          "query": [
+            {
+              "key": "tracking_id",
+              "value": "61700690"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Driver Create Order",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzU2MjUzMjIzLCJpYXQiOjE3NTU5OTQwMjMsImp0aSI6ImYxM2EwYjFkM2JhMzRmZDc4NDY1MTVmNzA5Yjk2YTI5IiwidXNlcl9pZCI6IjkifQ.PS6MUtQpFN2hHtJDaE6IK8sly9It2Q4VTrULuL1ON8E",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"sender_name\": \"John Sender\",\r\n    \"sender_phone\": \"+1234567890\",\r\n    \"sender_email\": \"sender@example.com\",\r\n    \"sender_address\": \"123 Sender St, City, Country\",\r\n    \"receiver_name\": \"Jane Receiver\",\r\n    \"receiver_phone\": \"+0987654321\",\r\n    \"receiver_email\": \"receiver@example.com\",\r\n    \"receiver_address\": \"456 Receiver Ave, City, Country\",\r\n    \"parcel_description\": \"A package containing books and electronics\",\r\n    \"additional_notes\": \"Fragile handle with care\",\r\n    \"price\": \"2550\",\r\n    \"delivery_date\": \"2025-12-25\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/orders/driver/create/",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "orders",
+            "driver",
+            "create",
+            ""
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
